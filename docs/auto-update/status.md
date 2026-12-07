@@ -15,9 +15,9 @@ Conference entries follow proceedings-style schedules. Journal entries follow a 
 - Covered venue-year groups: **161**
 - Covered papers: **159,732**
 - Covered fine topics: **7,483**
-- Pending due venue-years: **45**
+- Pending due venue-years: **46**
 - Rolling refresh venue-years: **8**
-- Watching venue-years: **1**
+- Watching venue-years: **0**
 
 ## Update Queue
 
@@ -64,6 +64,7 @@ Conference entries follow proceedings-style schedules. Journal entries follow a 
 | JMLR | 2026 | journal | `pending_due` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
 | KDD | 2026 | conference | `pending_due` | annual | 8 | ACM Digital Library / KDD proceedings | Research track main conference papers. |
 | NAACL | 2026 | conference | `pending_due` | annual | 6 | ACL Anthology | Main conference papers only. |
+| NeurIPS | 2026 | conference | `pending_due` | annual | 12 | NeurIPS proceedings / OpenReview | Main conference accepted papers. |
 | SIGIR | 2026 | conference | `pending_due` | annual | 7 | ACM Digital Library / SIGIR proceedings | Full research papers. |
 | TIP | 2026 | journal | `pending_due` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
 | TPAMI | 2026 | journal | `pending_due` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
@@ -76,7 +77,6 @@ Conference entries follow proceedings-style schedules. Journal entries follow a 
 | TKDE | 2026 | journal | `rolling_refresh` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
 | TMM | 2026 | journal | `rolling_refresh` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
 | TNNLS | 2026 | journal | `rolling_refresh` | rolling | 1 | OpenAlex journal source metadata | Rolling publication-year journal articles. |
-| NeurIPS | 2026 | conference | `watching` | annual | 12 | NeurIPS proceedings / OpenReview | Main conference accepted papers. |
 
 ## Current Coverage
 

@@ -248,9 +248,9 @@
     "covered_papers": 159732,
     "covered_topics": 7483,
     "covered_venue_years": 161,
-    "pending_due": 45,
+    "pending_due": 46,
     "rolling_refresh": 8,
-    "watching": 1
+    "watching": 0
   },
   "update_queue": [
     {
@@ -664,6 +664,16 @@
       "year": 2026
     },
     {
+      "expected_month": 12,
+      "frequency": "annual",
+      "scope": "Main conference accepted papers.",
+      "source": "NeurIPS proceedings / OpenReview",
+      "state": "pending_due",
+      "venue": "NeurIPS",
+      "venue_type": "conference",
+      "year": 2026
+    },
+    {
       "expected_month": 7,
       "frequency": "annual",
       "scope": "Full research papers.",
@@ -781,16 +791,6 @@
       "state": "rolling_refresh",
       "venue": "TNNLS",
       "venue_type": "journal",
-      "year": 2026
-    },
-    {
-      "expected_month": 12,
-      "frequency": "annual",
-      "scope": "Main conference accepted papers.",
-      "source": "NeurIPS proceedings / OpenReview",
-      "state": "watching",
-      "venue": "NeurIPS",
-      "venue_type": "conference",
       "year": 2026
     }
   ]
